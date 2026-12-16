@@ -16,20 +16,22 @@
 Garage Player is an open-source **IPTV player for Samsung Smart TV** that plays **M3U / M3U8** and **Xtream Codes** playlists with an **EPG** TV guide on Tizen. It is the IPTV app from [**Garage Home**](https://github.com/zerodevb/garage-home), packaged on its own. It is designed for the remote, fast on older TVs and brings no ads or accounts. Garage Player does not include any channels; bring your own playlist.
 
 <p align="center">
-  <img src="docs/images/garage-player.jpg" alt="Garage Player IPTV channel list with preview" width="1000">
+  <img src="docs/images/garage-player-1.2.jpg" alt="Garage Player IPTV channel list with preview" width="1000">
 </p>
 <p align="center">
-  <img src="docs/images/garage-player-screens.jpg" alt="Garage Player screens: manage folders, settings and channel options" width="1000">
+  <img src="docs/images/garage-player-screens-1.2.jpg" alt="Garage Player screens: manage folders, settings and channel options" width="1000">
 </p>
 
 ## What's new
 
-**Garage Player 1.1.0**
+**Garage Player 1.2.0**
 
-- New IPTV icon and wordmark badge.
-- Play/Pause/Stop on the remote, plus Pause/Resume and Stop in the full-screen options; the screensaver stays off while a channel plays.
-- A no-internet message that resumes playback when the connection is back, loading spinners, and Back on the first screen asks before closing.
-- `GARAGE_STANDALONE=1` builds Garage Player for TVs without Vetro (playlists load straight from their servers; the TV doesn't block them).
+- **New look, shared with Garage Home:** a deeper background, clearer surfaces, white text and white focus that lifts, larger small text, and a logo mark next to the wordmark.
+- **Preview picture fixed:** in the "Fit" picture mode the TV pushed the small preview off the screen (sound, no picture). The preview now always fills its box; your picture mode applies at full screen.
+- **Folders:** ▶ goes into the channel list again; hold ◀ or ▶ to jump a page of folders.
+- **Faster with big playlists:** opening folders and switching folders in the channel overlay no longer re-read saved settings for every channel.
+- **Keeps itself fresh:** a channel list older than a day is downloaded again in the background, the guide is checked every hour, and a stream stuck on "Loading" for 30 seconds restarts.
+- Channels without a logo show their initials, and the channel list has a line of key hints.
 
 ## Features
 
